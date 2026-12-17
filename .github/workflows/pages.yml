@@ -1,0 +1,33 @@
+# Pubblica il sito di Spesato (spesato.borgioli.pro) su GitHub Pages a ogni push.
+# Copiato nel repository del sito da tools/publish-site.sh: modificalo qui, non là.
+# Prima volta: Settings › Pages › Build and deployment › Source = "GitHub Actions".
+name: Pubblica il sito
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

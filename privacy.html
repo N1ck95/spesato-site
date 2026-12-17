@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informativa sulla privacy · Spesato</title>
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="img/icon.png" alt="">Spesato</a>
+      <nav><a href="./">Home</a><a href="supporto.html">Supporto</a><a href="#english" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Informativa sulla privacy</h1>
+    <p class="updated">Ultimo aggiornamento: 17 dicembre 2026</p>
+
+    <p>Questa informativa descrive come l'app <strong>Spesato</strong> per iPhone e iPad tratta i dati. In breve: <strong>tracce GPS, viaggi, ricevute e note spese restano sul tuo dispositivo</strong>. Per calcolare i pedaggi l'app invia al server Spesato solo le tratte autostradali percorse, che il server usa per rispondere e non conserva.</p>
+
+    <h2>Titolare</h2>
+    <p>Niccolò Borgioli, sviluppatore dell'app e gestore del server Spesato. Contatto: <a href="mailto:info@borgioli.pro">info@borgioli.pro</a>.</p>
+
+    <h2>Dati che l'app usa sul dispositivo</h2>
+    <table>
+      <tr><th>Dato</th><th>A cosa serve</th><th>Dove resta</th></tr>
+      <tr><td>Posizione (GPS)</td><td>navigare, misurare i km percorsi durante una registrazione, riconoscere le tratte autostradali e i caselli attraversati</td><td>sul dispositivo</td></tr>
+      <tr><td>Viaggi, tratte e pedaggi</td><td>storico delle trasferte e calcolo dei rimborsi</td><td>sul dispositivo</td></tr>
+      <tr><td>Ricevute di telepedaggio (PDF UnipolMove)</td><td>sostituire le stime con gli importi pagati. Vengono letti solo data e ora di uscita, caselli, importo e fornitore; nome del cliente, codice del contratto e del dispositivo non vengono salvati</td><td>sul dispositivo</td></tr>
+      <tr><td>Veicoli, nome, note spese, impostazioni</td><td>compilare e esportare la nota spese</td><td>sul dispositivo</td></tr>
+    </table>
+    <p>La posizione viene usata solo mentre usi l'app o durante una registrazione o una navigazione che hai avviato tu. Con il permesso "Sempre" la registrazione riprende se iOS chiude l'app durante il viaggio. iOS mostra l'indicatore della posizione e puoi revocare il permesso in qualsiasi momento da Impostazioni › Privacy e sicurezza › Localizzazione.</p>
+    <p>Se consenti l'accesso a <strong>Movimento e fitness</strong>, durante una registrazione Spesato usa il sensore di movimento per capire quando scendi dall'auto e chiederti se terminare il viaggio. Questi dati vengono letti sul momento, non vengono salvati e non lasciano il dispositivo. Il permesso è facoltativo: senza, l'arrivo viene riconosciuto solo dalla posizione.</p>
+    <p>Questi dati vengono inclusi nel backup del dispositivo (iCloud o computer) secondo le impostazioni che hai scelto per iOS. Eliminando l'app li elimini dal dispositivo. I file che esporti (PDF, Excel…) vanno dove decidi tu di condividerli.</p>
+
+    <h2>Dati inviati in rete</h2>
+    <table>
+      <tr><th>Servizio</th><th>Quando</th><th>Cosa riceve</th></tr>
+      <tr><td><strong>Server Spesato</strong> (api.spesato.borgioli.pro, gestito dal titolare)</td><td>dopo ogni viaggio, per riconoscere le tratte e calcolare il pedaggio</td><td>per scaricare la rete autostradale e le tariffe: nessun dato del viaggio. Per il pedaggio: le tratte autostradali percorse (caselli di ingresso e uscita, km, pochi punti lungo l'autostrada, altitudine media) e la classe del veicolo, <strong>senza la traccia completa, senza data né ora</strong>. Il server calcola l'importo e non conserva la richiesta.</td></tr>
+      <tr><td>Server Spesato, tabelle ACI</td><td>quando mancano i costi chilometrici di un anno passato</td><td>marca, modello e codice ACI dei veicoli e gli anni dei viaggi; mai targhe, nomi, date o percorsi. Non vengono conservati.</td></tr>
+      <tr><td>Server Spesato, ricevute anonime (<strong>disattivato di base</strong>)</td><td>solo se lo attivi, dopo l'import di una ricevuta abbinata a un viaggio</td><td>caselli di ingresso e uscita, classe, importo pagato e calcolato, mese e fornitore; nessun identificativo, giorno, orario o posizione. Vengono conservati in forma aggregata per verificare e correggere i calcoli dei pedaggi.</td></tr>
+      <tr><td>Apple Maps (MapKit)</td><td>mappa, ricerca di indirizzi, percorsi, traffico, indirizzi di partenza e arrivo dei viaggi</td><td>le richieste necessarie al servizio, secondo l'<a href="https://www.apple.com/legal/privacy/">informativa di Apple</a></td></tr>
+      <tr><td>aci.gov.it</td><td>se il server Spesato non risponde o è disattivato</td><td>il download della pagina e dei file pubblici delle tabelle ACI</td></tr>
+      <tr><td>OpenStreetMap, servizio Overpass</td><td>se il server Spesato non risponde o è disattivato</td><td>le aree rettangolari (circa 11 × 8 km) attraversate dal viaggio, non la traccia</td></tr>
+    </table>
+    <p>Il server Spesato <strong>non registra gli indirizzi IP</strong> né altri log delle richieste, e non usa cookie o identificativi del dispositivo. Come per qualsiasi servizio Internet, aci.gov.it e i server Overpass ricevono l'indirizzo IP del dispositivo e lo trattano secondo le proprie informative (<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>).</p>
+    <p>In Impostazioni › Server Spesato puoi indicare un altro server o cancellare l'indirizzo: in quel caso l'app non contatta più il server del titolare e usa OpenStreetMap e una stima €/km.</p>
+
+    <h2>Base giuridica</h2>
+    <p>Le tratte inviate per il preventivo e i dati dei veicoli servono a fornire la funzione che chiedi (calcolo di pedaggi e rimborsi) e non vengono conservati. Le ricevute anonime vengono inviate solo con il tuo consenso, che puoi revocare in qualsiasi momento disattivando l'opzione; non contengono dati che permettano di identificarti.</p>
+
+    <h2>Notifiche</h2>
+    <p>Le notifiche sono locali: chiedono se sei arrivato quando la registrazione è ancora attiva, avvisano quando l'analisi di un viaggio è pronta o quando ci sono ricevute da importare. Non passano da server del titolare.</p>
+
+    <h2>Cosa Spesato non fa</h2>
+    <ul>
+      <li>non richiede un account e non invia nome, email o altri dati di contatto;</li>
+      <li>non contiene pubblicità né strumenti di analisi o tracciamento di terze parti;</li>
+      <li>non vende né condivide dati con nessuno.</li>
+    </ul>
+
+    <h2>Minori</h2>
+    <p>Spesato è pensata per adulti che guidano per lavoro e non raccoglie dati personali di nessuno, quindi nemmeno di minori.</p>
+
+    <h2>I tuoi diritti</h2>
+    <p>I dati personali restano sul tuo dispositivo e il server non conserva nulla che permetta di identificarti: presso il titolare non ci sono dati tuoi da consultare, correggere o cancellare. Per eliminare i dati basta cancellare i viaggi nell'app o disinstallarla. Per qualsiasi domanda scrivi a <a href="mailto:info@borgioli.pro">info@borgioli.pro</a>. Puoi sempre presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+    <h2>Questo sito</h2>
+    <p>Questo sito è ospitato su GitHub Pages (GitHub, Inc.), che riceve l'indirizzo IP dei visitatori secondo la propria <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">informativa</a>. Il sito non usa cookie né strumenti di analisi.</p>
+
+    <h2>Modifiche</h2>
+    <p>Se l'app cambierà il modo in cui tratta i dati, questa pagina verrà aggiornata e cambierà la data in alto prima del rilascio della nuova versione.</p>
+
+    <section id="english" lang="en">
+      <h2>Summary in English</h2>
+      <p>Spesato keeps GPS tracks, trips, toll receipts and expense reports on your device. It has no account, no ads and no analytics or tracking. To calculate tolls, the app sends the Spesato server (api.spesato.borgioli.pro, run by the developer) only the motorway sections driven: entry and exit toll booths, kilometres, a few points along the motorway, average altitude and vehicle class, with no full track, date or time. The server answers and keeps nothing, and it does not log IP addresses. Vehicle make, model and ACI code may be sent to fetch past mileage cost tables, and are not stored. Anonymous toll receipts (booths, class, amount, month, provider) are sent only if you turn that option on. The optional motion sensor is read on the device only, to tell when you get out of the car and offer to stop recording. Apple Maps handles maps, search and routes under Apple's privacy policy. You can change or remove the server in Settings › Spesato server. Contact: <a href="mailto:info@borgioli.pro">info@borgioli.pro</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Niccolò Borgioli</span>
+      <span><a href="./">Home</a> · <a href="supporto.html">Supporto</a> · <a href="mailto:info@borgioli.pro">info@borgioli.pro</a></span>
+    </div>
+  </footer>
+</body>
+</html>
